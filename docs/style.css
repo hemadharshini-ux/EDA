@@ -1,74 +1,131 @@
 
-/* Main application background */
-.stApp {
-    background: #F5F3FF;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3ff;
     color: #292345;
 }
 
-/* Main headings */
-h1, h2, h3 {
-    color: #5B21B6 !important;
-    font-weight: 700 !important;
-}
-
-/* Sidebar */
-[data-testid="stSidebar"] {
-    background: #EDE9FE;
-}
-
-/* Metric cards */
-[data-testid="stMetric"] {
-    background: #FFFFFF;
-    border: 1px solid #DDD6FE;
-    padding: 18px;
-    border-radius: 14px;
-    box-shadow: 0 3px 10px rgba(91, 33, 182, 0.08);
-}
-
-/* Buttons */
-.stButton > button {
-    background: #6C63FF;
+header {
+    background: linear-gradient(120deg, #6c63ff, #9333ea);
     color: white;
-    border-radius: 10px;
-    border: none;
-    padding: 8px 18px;
+    text-align: center;
+    padding: 40px 15px;
 }
 
-.stButton > button:hover {
-    background: #5B21B6;
-    color: white;
+header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
 }
 
-/* Tabs */
-.stTabs [data-baseweb="tab"] {
-    color: #5B21B6;
-    font-weight: 600;
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 15px;
 }
 
-/* Dataframes */
-[data-testid="stDataFrame"] {
-    border: 1px solid #DDD6FE;
-    border-radius: 10px;
-}
-
-/* Selectboxes and input fields */
-.stSelectbox, .stMultiSelect, .stTextInput {
+.panel {
     background: white;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(91, 33, 182, 0.08);
+}
+
+.panel h2 {
+    color: #5b21b6;
+    margin-bottom: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.card {
+    background: white;
+    padding: 22px 12px;
+    text-align: center;
+    border-radius: 14px;
+    border-bottom: 4px solid #8b5cf6;
+    box-shadow: 0 3px 12px rgba(91, 33, 182, 0.08);
+    color: #64748b;
+}
+
+.card h2 {
+    color: #6c63ff;
+    margin-top: 12px;
+    font-size: 28px;
+}
+
+input, select, button {
+    padding: 11px;
+    margin: 6px 4px;
+    border: 1px solid #ddd6fe;
     border-radius: 8px;
 }
 
-/* Success messages */
-[data-testid="stAlert"] {
-    border-radius: 10px;
+button {
+    background: #6c63ff;
+    color: white;
+    border: none;
+    cursor: pointer;
 }
 
-/* Divider */
-hr {
-    border-color: #DDD6FE;
+button:hover {
+    background: #5b21b6;
 }
 
-/* Main content containers */
-[data-testid="stVerticalBlockBorderWrapper"] {
-    background: white;
-    border-radius: 12px;
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 11px;
+    text-align: left;
+}
+
+th {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+tr:nth-child(even) {
+    background: #faf9ff;
+}
+
+#myChart {
+    max-height: 400px;
+    margin-top: 20px;
+}
+
+#status {
+    margin-top: 12px;
+    color: #64748b;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+@media (max-width: 700px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
