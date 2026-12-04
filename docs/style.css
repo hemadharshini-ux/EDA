@@ -129,3 +129,24 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+body {
+    background: #f3eaff;
+}
+
+.panel {
+    background: #ffffff;
+    border: 1px solid #e9d5ff;
+}
+
+header {
+    background: linear-gradient(135deg, #4c1d95, #7c3aed, #a855f7);
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff, #f5edff);
+}
+
+.panel h2 {
+    color: #6d28d9;
+}
