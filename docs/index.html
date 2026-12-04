@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDA Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+<header>
+    <h1>📊 EDA Dashboard</h1>
+    <p>Explore Data. Discover Insights. Visualize Results.</p>
+</header>
+<main>
+    <section class="panel">
+        <h2>Upload Dataset</h2>
+        <input type="file" id="csvFile" accept=".csv">
+        <p id="status">Upload a CSV file to start analysis.</p>
+    </section>
+    <section class="stats">
+        <div class="card">Total Rows<h2 id="rows">0</h2></div>
+        <div class="card">Total Columns<h2 id="columns">0</h2></div>
+        <div class="card">Missing Values<h2 id="missing">0</h2></div>
+        <div class="card">Duplicate Rows<h2 id="duplicates">0</h2></div>
+    </section>
+    <section class="panel">
+        <h2>Dataset Preview</h2>
+        <div class="table-wrap"><table id="dataTable"></table></div>
+    </section>
+    <section class="panel">
+        <h2>Data Visualization</h2>
+        <select id="chartType">
+            <option value="bar">Bar Chart</option>
+            <option value="pie">Pie Chart</option>
+            <option value="line">Line Chart</option>
+        </select>
+        <select id="columnSelect"></select>
+        <button onclick="drawChart()">Generate Chart</button>
+        <canvas id="myChart"></canvas>
+    </section>
+    <section class="panel">
+        <h2>Data Quality</h2>
+        <div id="quality"></div>
+    </section>
+    <section class="panel">
+        <h2>Statistical Summary</h2>
+        <div class="table-wrap"><table id="summaryTable"></table></div>
+    </section>
+</main>
+<footer>EDA Dashboard | Developed by Hemadharshini A</footer>
+<script src="script.js"></script>
+</body>
+</html>
