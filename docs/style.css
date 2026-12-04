@@ -1,0 +1,74 @@
+
+/* Main application background */
+.stApp {
+    background: #F5F3FF;
+    color: #292345;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #5B21B6 !important;
+    font-weight: 700 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #EDE9FE;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #DDD6FE;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(91, 33, 182, 0.08);
+}
+
+/* Buttons */
+.stButton > button {
+    background: #6C63FF;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 8px 18px;
+}
+
+.stButton > button:hover {
+    background: #5B21B6;
+    color: white;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #5B21B6;
+    font-weight: 600;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border: 1px solid #DDD6FE;
+    border-radius: 10px;
+}
+
+/* Selectboxes and input fields */
+.stSelectbox, .stMultiSelect, .stTextInput {
+    background: white;
+    border-radius: 8px;
+}
+
+/* Success messages */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Divider */
+hr {
+    border-color: #DDD6FE;
+}
+
+/* Main content containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: white;
+    border-radius: 12px;
+}
